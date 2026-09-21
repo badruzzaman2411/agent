@@ -18,79 +18,79 @@
 
 [^10]: Chiquita Thefirstly Noerman dan Aji Lukman Ibrahim, "Kriminalisasi Deepfake di Indonesia sebagai Bentuk Pelindungan Negara," *Jurnal USM Law Review* 7, no. 2 (2024): 603–21, https://doi.org/10.26623/julr.v7i2.8995.
 
-[^11]: Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik, Pasal 28 jo. Pasal 45A; lihat pula Estri Puspaningrum dkk., "Pertanggung Jawaban Pidana atas Penyebaran Hoaks melalui Media Sosial dalam Tinjauan UU ITE," *RIGGS: Journal of Artificial Intelligence and Digital Business* 4, no. 3 (2025): 4865–70, https://doi.org/10.31004/riggs.v4i3.2702.
+[^11]: Silvia Maharani Iskandar Putri dkk., "Kriminalisasi Penggunaan Deepfake dalam Tindak Pidana Penipuan dan Pencemaran Nama Baik: Tantangan dan Solusi Hukum," *Jurnal Hukum Legalita* 6, no. 2 (2024): 83–90, https://doi.org/10.47637/legalita.v6i2.1453.
 
 [^12]: Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi, Pasal 1 angka 1 dan Pasal 4 ayat (1); lihat pula Madalaine Christella Seveney dkk., "Urgensi Regulasi terhadap Penyalahgunaan Deepfake Berbasis AI (Artificial Intelligence) pada Konten Pornografi," *Disiplin: Majalah Civitas Akademika Sekolah Tinggi Ilmu Hukum Sumpah Pemuda* 31, no. 2 (2025): 97–106, https://doi.org/10.46839/disiplin.v31i2.1167.
 
-[^13]: Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana, Pasal 407 dan Pasal 622 ayat (1) huruf r dan huruf t jo. ayat (10) huruf a dan ayat (12); lihat pula Maria Karunia Putri Maan dkk., "Analisis Perlindungan Hukum terhadap Penyimpangan Artificial Intelligence dalam Tindak Pidana Deepfake Pornografi Berdasarkan Hukum Pidana," *Jurnal Riset Rumpun Ilmu Sosial, Politik dan Humaniora* 4, no. 1 (2025): 296–307, https://doi.org/10.55606/jurrish.v4i1.5071.
+[^13]: Kementerian Komunikasi dan Informatika, Surat Edaran Menteri Komunikasi dan Informatika Nomor 9 Tahun 2023 tentang Etika Kecerdasan Artifisial (Jakarta, 19 Desember 2023); lihat pula Ameena Syifa Dwiandari dan Ridwan Arifin, "Criminal Law Enforcement on Digital Identity Misuse in AI Era for Commercial Interests in Indonesia," *The Indonesian Journal of International Clinical Legal Education* 7, no. 1 (2025): 37–66, https://doi.org/10.15294/iccle.v7i1.25525.
 
-[^14]: Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual, Pasal 14.
+[^14]: Sindi Ayu Andira dan M. Endriyo Susila, "Overcoming Deepfake Porn Crimes in Indonesia," *Pena Justisia: Media Komunikasi dan Kajian Hukum* 23, no. 3 (2024): 2796–809, https://doi.org/10.31941/pj.v23i3.4232.
 
-[^15]: Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Pasal 10 ayat (1).
+[^15]: Edvinas Meskys dkk., "Regulating Deep Fakes: Legal and Ethical Considerations," *Journal of Intellectual Property Law & Practice* 15, no. 1 (2020): 24–31, https://doi.org/10.1093/jiplp/jpz167.
 
-[^16]: Jeremiah Maximillian Laza dan Rizky Karo Karo, "Perlindungan Hukum terhadap Artificial Intelligence dalam Aspek Penyalahgunaan Deepfake Technology pada Perspektif UU PDP dan GDPR," *Lex Prospicit* 1, no. 2 (2023): 136–52, https://doi.org/10.19166/lp.v1i2.7386.
+[^16]: Paul Roberts dan Adrian Zuckerman, *Criminal Evidence*, edisi ke-2 (Oxford: Oxford University Press, 2010).
 
-[^17]: Silvia Maharani Iskandar Putri dkk., "Kriminalisasi Penggunaan Deepfake dalam Tindak Pidana Penipuan dan Pencemaran Nama Baik: Tantangan dan Solusi Hukum," *Jurnal Hukum Legalita* 6, no. 2 (2024): 83–90, https://doi.org/10.47637/legalita.v6i2.1453; bandingkan Adnasohn Aqilla Respati, "Reformulasi UU ITE terhadap Artificial Intelligence Dibandingkan dengan Uni Eropa dan China AI Act Regulation," *Jurnal USM Law Review* 7, no. 3 (2024): 1737–58, https://doi.org/10.26623/julr.v7i3.10578.
+[^17]: Adnasohn Aqilla Respati, "Reformulasi UU ITE terhadap Artificial Intelligence Dibandingkan dengan Uni Eropa dan China AI Act Regulation," *Jurnal USM Law Review* 7, no. 3 (2024): 1737–58, https://doi.org/10.26623/julr.v7i3.10578.
 
-[^18]: Arvitto, "Implikasi Hukum Deepfake," 73–82.
+[^18]: Ruben Tolosana dkk., "Deepfakes and Beyond: A Survey of Face Manipulation and Fake Detection," *Information Fusion* 64 (Desember 2020): 131–48, https://doi.org/10.1016/j.inffus.2020.06.014.
 
-[^19]: Kementerian Komunikasi dan Informatika, Surat Edaran Menteri Komunikasi dan Informatika Nomor 9 Tahun 2023 tentang Etika Kecerdasan Artifisial (Jakarta, 19 Desember 2023); lihat pula Ameena Syifa Dwiandari dan Ridwan Arifin, "Criminal Law Enforcement on Digital Identity Misuse in AI Era for Commercial Interests in Indonesia," *The Indonesian Journal of International Clinical Legal Education* 7, no. 1 (2025): 37–66, https://doi.org/10.15294/iccle.v7i1.25525.
+[^19]: Mika Westerlund, "The Emergence of Deepfake Technology: A Review," *Technology Innovation Management Review* 9, no. 11 (2019): 39–52, https://doi.org/10.22215/timreview/1282.
 
-[^20]: *Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)*, Pasal 3 angka 60, Pasal 50 ayat (4), dan Pasal 113 huruf c.
+[^20]: Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, Pasal 12 ayat (1) dan Pasal 22 ayat (1) dan (2).
 
-[^21]: TAKE IT DOWN Act, Pub. L. No. 119-12, 139 Stat. 98 (2025), § 3.
+[^21]: *Regulation (EU) 2024/1689*, Pasal 3 angka 60 dan Pasal 50 ayat (4).
 
-[^22]: Coalition for Content Provenance and Authenticity, *C2PA Technical Specification* 2.4, https://spec.c2pa.org/specifications/specifications/2.4/index.html; bandingkan C2PA, *C2PA Technical Specification* 2.2 (2025), https://spec.c2pa.org/specifications/specifications/2.2/index.html.
+[^22]: Cal. Elec. Code § 20010 (AB 602, 2019), dimodifikasi oleh AB 853 (2025); Cal. Elec. Code § 20011 (AB 730, 2019), sebagaimana diperpanjang masa berlakunya oleh AB 972 (2025).
 
-[^23]: Kementerian Komunikasi dan Digital, "Atur Tata Kelola Pemanfaatan AI, Pemerintah Siapkan Perpres," Siaran Pers No. 131/HM-KKD/07/2025, 17 Juli 2025, https://portal.komdigi.go.id/kanal-publik/berita-kini/9480.
+[^23]: Kementerian Komunikasi dan Informatika, Surat Edaran Menkominfo Nomor 9 Tahun 2023.
 
-[^24]: Sindi Ayu Andira dan M. Endriyo Susila, "Overcoming Deepfake Porn Crimes in Indonesia," *Pena Justisia: Media Komunikasi dan Kajian Hukum* 23, no. 3 (2024): 2796–809, https://doi.org/10.31941/pj.v23i3.4232.
+[^24]: *Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)*, Pasal 3 angka 60, Pasal 50 ayat (4), dan Pasal 113 huruf c.
 
-[^25]: Edvinas Meskys dkk., "Regulating Deep Fakes: Legal and Ethical Considerations," *Journal of Intellectual Property Law & Practice* 15, no. 1 (2020): 24–31, https://doi.org/10.1093/jiplp/jpz167.
+[^25]: Kementerian Komunikasi dan Digital, "Atur Tata Kelola Pemanfaatan AI, Pemerintah Siapkan Perpres," Siaran Pers No. 131/HM-KKD/07/2025, 17 Juli 2025, https://portal.komdigi.go.id/kanal-publik/berita-kini/9480.
 
-[^26]: Paul Roberts dan Adrian Zuckerman, *Criminal Evidence*, edisi ke-2 (Oxford: Oxford University Press, 2010).
+[^26]: Meskys dkk., "Regulating Deep Fakes," 24–31; bandingkan Respati, "Reformulasi UU ITE terhadap Artificial Intelligence," 1737–58.
 
-[^27]: Ruben Tolosana dkk., "Deepfakes and Beyond: A Survey of Face Manipulation and Fake Detection," *Information Fusion* 64 (Desember 2020): 131–48, https://doi.org/10.1016/j.inffus.2020.06.014.
+[^27]: Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi, Pasal 1 angka 1 dan Pasal 4 ayat (1).
 
-[^28]: Mika Westerlund, "The Emergence of Deepfake Technology: A Review," *Technology Innovation Management Review* 9, no. 11 (2019): 39–52, https://doi.org/10.22215/timreview/1282.
+[^28]: Arvitto, "Implikasi Hukum Deepfake," 73–82.
 
-[^29]: Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, Pasal 12 ayat (1) dan Pasal 22 ayat (1) dan (2).
+[^29]: Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Pasal 10 ayat (1); dan Laza dan Karo Karo, "Perlindungan Hukum terhadap Artificial Intelligence," 136.
 
-[^30]: *Regulation (EU) 2024/1689*, Pasal 3 angka 60 dan Pasal 50 ayat (4).
+[^30]: Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi, Pasal 1 angka 1 dan Pasal 4 ayat (1).
 
-[^31]: TAKE IT DOWN Act, Pub. L. No. 119-12 (2025), § 3 dan § 6.
+[^31]: Silvia Maharani Iskandar Putri dkk., "Kriminalisasi Penggunaan Deepfake dalam Tindak Pidana Penipuan dan Pencemaran Nama Baik: Tantangan dan Solusi Hukum," *Jurnal Hukum Legalita* 6, no. 2 (2024): 83–90, https://doi.org/10.47637/legalita.v6i2.1453.
 
-[^32]: Cal. Elec. Code § 20010 (AB 602, 2019), dimodifikasi oleh AB 853 (2025); Cal. Elec. Code § 20011 (AB 730, 2019), sebagaimana diperpanjang masa berlakunya oleh AB 972 (2025).
+[^32]: Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Pasal 10 ayat (1).
 
-[^33]: Kementerian Komunikasi dan Informatika, Surat Edaran Menkominfo Nomor 9 Tahun 2023.
+[^33]: Jeremiah Maximillian Laza dan Rizky Karo Karo, "Perlindungan Hukum terhadap Artificial Intelligence dalam Aspek Penyalahgunaan Deepfake Technology pada Perspektif UU PDP dan GDPR," *Lex Prospicit* 1, no. 2 (2023): 136–52, https://doi.org/10.19166/lp.v1i2.7386.
 
-[^34]: Meskys dkk., "Regulating Deep Fakes," 24–31; bandingkan Respati, "Reformulasi UU ITE terhadap Artificial Intelligence," 1737–58.
+[^34]: Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik sebagaimana diubah dengan Undang-Undang Nomor 19 Tahun 2016, Pasal 26 ayat (1) dan ayat (2).
 
-[^35]: Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Pasal 10 ayat (1); dan Laza dan Karo Karo, "Perlindungan Hukum terhadap Artificial Intelligence," 136–52.
+[^35]: Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi, Pasal 1 angka 1 dan Pasal 4 ayat (1).
 
-[^36]: Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik sebagaimana diubah dengan Undang-Undang Nomor 19 Tahun 2016, Pasal 26 ayat (1) dan ayat (2).
+[^36]: Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana, Pasal 407 dan Pasal 622 ayat (1) huruf r dan huruf t jo. ayat (10) huruf a dan ayat (12); lihat pula Maria Karunia Putri Maan dkk., "Analisis Perlindungan Hukum terhadap Penyimpangan Artificial Intelligence dalam Tindak Pidana Deepfake Pornografi Berdasarkan Hukum Pidana," *Jurnal Riset Rumpun Ilmu Sosial, Politik dan Humaniora* 4, no. 1 (2025): 296–307, https://doi.org/10.55606/jurrish.v4i1.5071.
 
-[^37]: Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi, Pasal 1 angka 1 dan Pasal 4 ayat (1).
+[^37]: Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana, Pasal 407 dan Pasal 622 ayat (1) huruf t serta ayat (12).
 
-[^38]: Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana, Pasal 407 jo. Pasal 622 ayat (1) huruf t dan ayat (12).
+[^38]: Farid, "Creating, Using, Misusing, and Detecting Deep Fakes."
 
-[^39]: Hany Farid, "Creating, Using, Misusing, and Detecting Deep Fakes," *Journal of Online Trust and Safety* 1, no. 4 (2022), https://doi.org/10.54501/jots.v1i4.56.
+[^39]: Chesney dan Citron, "Deep Fakes."
 
-[^40]: Chesney dan Citron, "Deep Fakes."
+[^40]: Yisroel Mirsky dan Wenke Lee, "The Creation and Detection of Deepfakes: A Survey," *ACM Computing Surveys* 54, no. 1 (2021): 1–41, https://doi.org/10.1145/3425780.
 
-[^41]: Yisroel Mirsky dan Wenke Lee, "The Creation and Detection of Deepfakes: A Survey," *ACM Computing Surveys* 54, no. 1 (2021): 1–41, https://doi.org/10.1145/3425780.
+[^41]: Britt Paris dan Joan Donovan, *Deepfakes and Cheap Fakes: The Manipulation of Audio and Visual Evidence* (New York: Data & Society Research Institute, 2019), https://doi.org/10.69985/GTFQ8529.
 
-[^42]: Britt Paris dan Joan Donovan, *Deepfakes and Cheap Fakes: The Manipulation of Audio and Visual Evidence* (New York: Data & Society Research Institute, 2019), https://doi.org/10.69985/GTFQ8529.
+[^42]: Rosa Agustina, *Perbuatan Melawan Hukum* (Jakarta: Program Pascasarjana Fakultas Hukum Universitas Indonesia, 2003).
 
-[^43]: Rosa Agustina, *Perbuatan Melawan Hukum* (Jakarta: Program Pascasarjana Fakultas Hukum Universitas Indonesia, 2003).
+[^43]: Catherine Jasserand, "Deceptive Deepfakes: Is the Law Coping with AI-Altered Representations of Ourselves?," *2024 International Conference of the Biometrics Special Interest Group (BIOSIG)*, Darmstadt, 25–27 September 2024, 1–4, https://doi.org/10.1109/BIOSIG61931.2024.10786729.
 
-[^44]: Catherine Jasserand, "Deceptive Deepfakes: Is the Law Coping with AI-Altered Representations of Ourselves?," *2024 International Conference of the Biometrics Special Interest Group (BIOSIG)*, Darmstadt, 25–27 September 2024, 1–4, https://doi.org/10.1109/BIOSIG61931.2024.10786729.
+[^44]: *Regulation (EU) 2022/2065 on a Single Market for Digital Services (Digital Services Act)*, Pasal 34 dan Pasal 35.
 
-[^45]: *Regulation (EU) 2022/2065 on a Single Market for Digital Services (Digital Services Act)*, Pasal 34 dan Pasal 35.
+[^45]: Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat, Pasal 15.
 
-[^46]: Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat, Pasal 15.
+[^46]: Keputusan Menteri Komunikasi dan Digital Nomor 127 Tahun 2026 tentang Pengenaan Sanksi Administratif atas Pelanggaran Kewajiban Tata Kelola bagi Penyelenggara Sistem Elektronik Lingkup Privat; lihat pula Kementerian Komunikasi dan Digital, Sistem Kepatuhan Moderasi Konten (SAMAN), https://saman.komdigi.go.id/.
 
-[^47]: Keputusan Menteri Komunikasi dan Digital Nomor 127 Tahun 2026 tentang Pengenaan Sanksi Administratif atas Pelanggaran Kewajiban Tata Kelola bagi Penyelenggara Sistem Elektronik Lingkup Privat; lihat pula Kementerian Komunikasi dan Digital, Sistem Kepatuhan Moderasi Konten (SAMAN), https://saman.komdigi.go.id/.
+[^47]: Coalition for Content Provenance and Authenticity, *C2PA Technical Specification 2.2*; dan Peraturan Pemerintah Nomor 71 Tahun 2019, Pasal 22.
 
 [^48]: *Regulation (EU) 2024/1689*, Pasal 3 angka 60; TAKE IT DOWN Act, Pub. L. No. 119-12 (2025).
 
@@ -116,7 +116,7 @@
 
 [^59]: Peraturan Presiden Nomor 28 Tahun 2021 tentang Badan Siber dan Sandi Negara.
 
-[^60]: Andrea Roth, "Machine Testimony," *Yale Law Journal* 126, no. 7 (2017): 1972–2053.
+[^60]: Roth, "Machine Testimony."
 
 [^61]: Abousud, "Deepfake-Induced Harm and AI Accountability."
 
@@ -154,4 +154,4 @@
 
 [^78]: Mahkamah Konstitusi Republik Indonesia, Putusan Nomor 50/PUU-VI/2008.
 
-[^79]: *International Covenant on Civil and Political Rights*, Pasal 19 ayat (3); dan Meskys dkk., "Regulating Deep Fakes," 28–30.
+[^79]: Kementerian Komunikasi dan Digital, "Atur Tata Kelola Pemanfaatan AI, Pemerintah Siapkan Perpres," Siaran Pers No. 131/HM-KKD/07/2025, 17 Juli 2025, https://portal.komdigi.go.id/kanal-publik/berita-kini/9480.
